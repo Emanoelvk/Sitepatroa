@@ -1,0 +1,90 @@
+/* Fonte básica */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fdfbf6; /* marfim */
+  color: #333;
+  text-align: center;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, #d4af37, #fdfbf6); /* dourado e marfim */
+  color: #fff;
+  padding: 40px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  color: #fff8dc;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+
+/* Galeria */
+#galeria {
+  padding: 40px 20px;
+}
+
+#galeria h2 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.fotos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.fotos img {
+  width: 250px;
+  height: auto;
+  border-radius: 12px;
+  border: 3px solid #d4af37;
+  transition: transform 0.3s;
+}
+
+.fotos img:hover {
+  transform: scale(1.05);
+}
+
+/* Contato */
+#contato {
+  padding: 40px 20px;
+  background-color: #fff8dc; /* tom marfim mais suave */
+}
+
+#contato h2 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+#contato button {
+  background-color: #d4af37;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#contato button:hover {
+  background-color: #bfa233;
+}
+
+/* Rodapé */
+footer {
+  background-color: #d4af37;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
